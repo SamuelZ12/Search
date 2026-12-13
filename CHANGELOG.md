@@ -13,7 +13,7 @@ in [ROADMAP.md](ROADMAP.md).
 
 ### Added
 
-- macOS can suggest a verification code from Messages at the focused field in a regular HTTPS tab, including a code field that masks its digits. Click to fill or press Esc to dismiss. On by default; turn it off in **Settings › Passwords › Offer codes from Messages**. ([#2378](https://github.com/driceroland/Search/issues/2378))
+- macOS can suggest a verification code from Messages at the focused field in a regular HTTPS tab, including a code field that masks its digits. Click to fill or press Esc to dismiss. On by default; turn it off in **Settings › Passwords › Fill in sign-ins › Offer codes from Messages**. `swift test --filter "MessageCodeTargetTests|FormFieldCorpusTests|CertificateExceptionTests|SettingsIndexTests"`. Thanks [@Shreyasdbz](https://github.com/Shreyasdbz) ([#2409](https://github.com/driceroland/Search/pull/2409), [#2378](https://github.com/driceroland/Search/issues/2378))
 
 ### Fixed
 
